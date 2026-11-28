@@ -1,0 +1,4 @@
+year,airport,kq_movements,kq_passengers,kq_freight_kg,all_movements,all_passengers,all_freight_kg,printed_page,pdf_page,source_url
+2022,DSS,212,20160,27080,25455,2623221,34309369,20,20,https://anacim.sn/IMG/pdf/bulletin_statistiques_trafic_aerien_2022.pdf#page=20
+2023,DSS,550,46875,24170,28481,2942595,38624108,19,19,https://www.anacim.sn/IMG/pdf/bulletin_statistiques_trafic_aerien_2023.pdf#page=19
+2024,DSS,664,54089,61508,27715,2925964,39921789,28,28,https://anacim.sn/IMG/pdf/bulletin_statistiques_trafic_aerien_2024.pdf#page=28
