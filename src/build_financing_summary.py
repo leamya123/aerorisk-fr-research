@@ -83,7 +83,7 @@ def build(out=OUT):
         "note":NOTE
     }
     out.parent.mkdir(exist_ok=True,parents=True)
-    out.write_text(json.dumps(output,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    out.write_bytes((json.dumps(output, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
     print(f"Verified {len(auction)} monthly auction observations and {len(bank)} quarters. Saved {out}")
     return output
 

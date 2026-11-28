@@ -53,7 +53,7 @@ def compute():
 def write_report(out=OUTPUT):
     x=compute()
     out.parent.mkdir(exist_ok=True,parents=True)
-    out.write_text(json.dumps(x,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    out.write_bytes((json.dumps(x, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
     print(f"Wrote 2020-2025 annual rates summary to {out}")
     return x
 
